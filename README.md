@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Shilpa Dinda 👋
 
-<!--
-**shilpa3030/shilpa3030** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student | Data Science
 
-Here are some ideas to get you started:
+### About Me
+- 🌱 Learning Python, Machine Learning and Data Science.
+- 💻 Interested in AI, ML and Software Development.
+- 🚀 Building real-world projects and improving my problem-solving skills.
+- 🎯 Aspiring Data Scientist.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- **Languages:** Python, R, C
+- **Data Science:** Pandas, NumPy, Matplotlib, Scikit-learn
+- **Web Development:** HTML, CSS, JavaScript, React
+- **Tools:** Git, GitHub, VS Code
+- **Database:** MySQL, MongoDB
+
+### Featured Projects
+- TrustChain AI – ML-powered Supply Chain Risk Detection
+- Matchskills – Freelancing Platform
+- TrojanScan AI – AI-based Malware Detection
+
+### Connect With Me
+- LinkedIn: [[Your LinkedIn URL](https://www.linkedin.com/in/shilpa-dinda-b6285132b)]
+- Email: [shilpadinda422@gmail.com]
+
